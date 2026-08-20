@@ -1,6 +1,6 @@
 # PocketTV
 
-PocketTV is a native IPTV player for the Miyoo Mini Plus running OnionOS 4.3.x. This repository contains the ready-to-install **v3.1.1** application package.
+PocketTV is a native IPTV player for the Miyoo Mini Plus running OnionOS 4.3.x. This repository contains the ready-to-install **v3.1.1** application package and the complete source code for its bundled binaries.
 
 Its Go interface draws directly to the 640x480 framebuffer and reads the gamepad directly, without launching Onion Terminal. PocketTV builds a local channel catalog from the public [iptv-org](https://github.com/iptv-org/iptv) dataset and uses an on-demand ARM bridge to make HTTPS and HLS streams compatible with the older `ffplay` bundled with OnionOS.
 
@@ -51,6 +51,41 @@ A clean installation needs one manual channel database update from **Settings > 
 In **My Playlists**, select **+ Add Playlist**, enter a name and an HTTP/HTTPS M3U URL, then press **START**. Opening a new list downloads and caches it; **Y** refreshes the selected list. Existing lists can also be edited in `data/sources.txt` using `Name|URL`, one per line.
 
 The bundled `bin/pockettv-ui` and `bin/pockettv-bridge` executables are static Linux ARMv7 builds for the target device. See [`README.txt`](README.txt) for detailed behavior, settings, troubleshooting, and the complete release history.
+
+## Source code and builds
+
+The source for every bundled PocketTV binary is included in this repository:
+
+- `src/ui` contains the native framebuffer and gamepad interface.
+- `src/bridge` contains the HTTPS/HLS playback bridge and catalog builder.
+- `tests` contains the POSIX shell test suite.
+
+The v3.1.1 binaries were built with Go 1.26.5 using `CGO_ENABLED=0`, `GOOS=linux`, `GOARCH=arm`, `GOARM=7`, and `-trimpath`.
+
+Run the tests:
+
+```sh
+cd src/ui
+go test ./...
+
+cd ../bridge
+go test ./...
+
+cd ../..
+sh tests/test_shell.sh
+```
+
+Rebuild the Linux ARMv7 binaries:
+
+```sh
+cd src/ui
+CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=7 \
+  go build -trimpath -o ../../bin/pockettv-ui .
+
+cd ../bridge
+CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=7 \
+  go build -trimpath -o ../../bin/pockettv-bridge .
+```
 
 ## Third-party software
 
