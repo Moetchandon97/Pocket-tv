@@ -1,0 +1,2 @@
+# Optional custom playlists. PocketTV can also add these from My Playlists.
+# Format: Playlist Name|https://example.com/list.m3u

@@ -1,0 +1,42 @@
+THIRD-PARTY NOTICES
+===================
+
+PocketFlex
+Copyright (c) 2026 jackharvest
+Source: https://github.com/jackharvest/PocketFlex
+License: MIT
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+PocketFeeds
+Copyright (c) 2026 PocketFeeds contributors
+Source: https://github.com/IC-0n417/PocketFeeds
+License: MIT (the MIT terms printed above apply)
+PocketTV's direct framebuffer, evdev input and compact bitmap font code were
+adapted from this project.
+
+iptv-org/iptv
+Source: https://github.com/iptv-org/iptv
+License: repository public-domain dedication / LICENSE.
+PocketTV does not bundle or redistribute video files. It downloads public
+playlist URLs at runtime.
+
+OnionOS / FFplay
+PocketTV calls the ffplay binary already supplied by the user's OnionOS
+installation. That binary is not redistributed in this package.

@@ -1,0 +1,6 @@
+{
+  "label": "PocketTV",
+  "icon": "/mnt/SDCARD/App/PocketTV/res/icon.png",
+  "launch": "launch.sh",
+  "description": "Native IPTV player for Miyoo Mini Plus"
+}

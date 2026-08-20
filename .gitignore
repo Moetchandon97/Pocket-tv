@@ -1,0 +1,15 @@
+# Runtime state generated on the device
+/data/
+
+# Local bridge builds and test artifacts
+/src/bridge/pockettv-bridge
+/src/ui/pockettv-ui
+*.test
+*.out
+*.log
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
